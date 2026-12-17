@@ -1,0 +1,13 @@
+name: heron_and_pond_2d
+description: A quiet 2D pond scene with a heron.
+version: 1.0.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
